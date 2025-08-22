@@ -1,0 +1,115 @@
+{
+  "emotion_mappings": {
+    "happy": {
+      "hotkey_id": "emotion_happy",
+      "confidence_threshold": 0.4,
+      "cooldown": 2.0,
+      "description": "Happy/joyful expression"
+    },
+    "excited": {
+      "hotkey_id": "emotion_excited",
+      "confidence_threshold": 0.5,
+      "cooldown": 1.5,
+      "description": "Excited/energetic expression"
+    },
+    "sad": {
+      "hotkey_id": "emotion_sad",
+      "confidence_threshold": 0.4,
+      "cooldown": 3.0,
+      "description": "Sad/disappointed expression"
+    },
+    "angry": {
+      "hotkey_id": "emotion_angry",
+      "confidence_threshold": 0.5,
+      "cooldown": 2.5,
+      "description": "Angry/frustrated expression"
+    },
+    "surprised": {
+      "hotkey_id": "emotion_surprised",
+      "confidence_threshold": 0.4,
+      "cooldown": 1.0,
+      "description": "Surprised/shocked expression"
+    },
+    "confused": {
+      "hotkey_id": "emotion_confused",
+      "confidence_threshold": 0.4,
+      "cooldown": 2.0,
+      "description": "Confused/puzzled expression"
+    },
+    "neutral": {
+      "hotkey_id": "emotion_neutral",
+      "confidence_threshold": 0.2,
+      "cooldown": 1.0,
+      "description": "Neutral/default expression"
+    }
+  },
+  "content_mappings": {
+    "gaming": {
+      "scene_id": "gaming_scene",
+      "expressions": {
+        "victory": "gaming_victory",
+        "defeat": "gaming_defeat",
+        "focus": "gaming_focus"
+      },
+      "description": "Gaming-related expressions and scenes"
+    },
+    "chatting": {
+      "scene_id": "chatting_scene",
+      "expressions": {
+        "greeting": "chat_greeting",
+        "thanks": "chat_thanks",
+        "reading": "chat_reading"
+      },
+      "description": "Chat interaction expressions"
+    },
+    "reaction": {
+      "scene_id": "reaction_scene",
+      "expressions": {
+        "watching": "react_watching",
+        "laughing": "react_laughing",
+        "thinking": "react_thinking"
+      },
+      "description": "Reaction content expressions"
+    }
+  },
+  "parameter_mappings": {
+    "voice_energy": {
+      "parameter_id": "VoiceFrequencyPH",
+      "min_value": -30.0,
+      "max_value": 30.0,
+      "description": "Mouth movement based on voice energy"
+    },
+    "emotion_intensity": {
+      "parameter_id": "EmotionIntensity",
+      "min_value": 0.0,
+      "max_value": 1.0,
+      "description": "Overall emotion intensity"
+    }
+  },
+  "special_triggers": {
+    "keyword_reactions": {
+      "subscribe": "special_subscribe",
+      "follow": "special_follow",
+      "donation": "special_donation",
+      "raid": "special_raid"
+    },
+    "threshold_triggers": {
+      "high_energy": {
+        "hotkey_id": "high_energy_mode",
+        "audio_threshold": 0.8,
+        "duration": 5.0
+      },
+      "whisper_mode": {
+        "hotkey_id": "whisper_mode",
+        "audio_threshold": 0.1,
+        "duration": 3.0
+      }
+    }
+  },
+  "fallback_settings": {
+    "default_emotion": "neutral",
+    "error_expression": "emotion_confused",
+    "no_speech_timeout": 10.0,
+    "return_to_neutral": true
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "audio": {
+    "sample_rate": 16000,
+    "frame_duration": 30,
+    "vad_mode": 3,
+    "device": null,
+    "min_speech_duration": 0.5
+  },
+  "llm": {
+    "model_type": "ollama",
+    "model_name": "qwen2.5:0.5b",
+    "device": "auto",
+    "temperature": 0.7,
+    "max_tokens": 200
+  },
+  "vts": {
+    "host": "localhost",
+    "port": 8001,
+    "plugin_name": "VTuber Expression Tool",
+    "plugin_developer": "VTuber Expression Tool",
+    "plugin_icon": null,
+    "connection_timeout": 10.0
+  },
+  "emotion": {
+    "confidence_threshold": 0.3,
+    "emotion_duration": 2.0,
+    "cooldown_period": 1.0,
+    "fallback_emotion": "neutral",
+    "enable_none_emotion": true,
+    "none_emotion_keywords": ["no expression", "no emotion", "stay neutral", "no reaction", "dont react", "keep still"]
+  },
+  "background": {
+    "enable_background_detection": true,
+    "background_keywords": {
+      "beach": ["beach", "ocean", "sand", "waves", "shore", "seaside", "coast"],
+      "room": ["room", "bedroom", "my room", "personal room", "own room", "private room"],
+      "office": ["office", "workspace", "work", "desk", "professional"],
+      "park": ["park", "garden", "outdoor", "outside", "nature", "trees"],
+      "space": ["space", "galaxy", "stars", "cosmic", "universe", "nebula"],
+      "city": ["city", "urban", "downtown", "street", "building", "metropolis"],
+      "forest": ["forest", "woods", "jungle", "trees", "wilderness"],
+      "studio": ["studio", "recording", "broadcast", "streaming"]
+    },
+    "trigger_phrases": [
+      "let's go to",
+      "let's move to", 
+      "take me to",
+      "take us to",
+      "change background to",
+      "switch to",
+      "go to",
+      "move to"
+    ]
+  },
+  "logging": {
+    "enable_session_logging": true,
+    "log_directory": "logs",
+    "auto_save_interval": 10,
+    "save_formats": ["json", "srt", "webvtt", "txt"],
+    "save_on_exit": true
+  }
+}
